@@ -15,6 +15,8 @@ root: /Gallery
 photography_page:
   slogan: true
   slogan_descr: '旅行影集'
+  travel_slogan: true
+  travel_slogan_descr: '足迹地图'
 
 theme_config:
   skin: classic
