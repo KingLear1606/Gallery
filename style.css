@@ -1,0 +1,110 @@
+/* Match the pre-redesign deployment (4f0c7c9) with the current theme templates. */
+:root[data-skin='classic'] body:has(.album-area),
+:root[data-skin='classic'] body:has(.post-album) {
+  background-color: #fff;
+}
+
+[data-skin='classic'] .gpro-slogan {
+  max-width: none;
+  font-family: inherit;
+  font-size: 36px;
+  line-height: inherit;
+  letter-spacing: normal;
+  color: #3d4350;
+}
+
+[data-skin='classic'] .gpro-container {
+  margin-top: 120px;
+  gap: 12px;
+}
+
+/* Let the Tailwind container breakpoints, loaded after this file, set the width. */
+:where([data-skin='classic']) .gpro-container {
+  max-width: none;
+}
+
+/* The current markup uses an image element to keep native lazy loading. */
+[data-skin='classic'] .gpro-tile {
+  min-height: 211px;
+  border-radius: 0;
+  transition: box-shadow .15s ease-in-out;
+}
+
+[data-skin='classic'] .gpro-tile img {
+  position: absolute;
+  inset: 0;
+}
+
+[data-skin='classic'] .gpro-container:hover .gpro-tile {
+  opacity: 1;
+}
+
+[data-skin='classic'] .gpro-tile:hover {
+  box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+}
+
+[data-skin='classic'] .gpro-tile-descr {
+  align-items: center;
+  justify-content: center;
+  padding: 0 0 .85em;
+  background: rgb(9, 9, 11);
+  transition: opacity .15s ease-in-out;
+}
+
+[data-skin='classic'] .gpro-tile:hover .gpro-tile-descr,
+[data-skin='classic'] .gpro-tile:focus-visible .gpro-tile-descr {
+  opacity: .8;
+}
+
+[data-skin='classic'] .post-album .album-item {
+  background-color: #000;
+  border-color: #000;
+  border-radius: 2px;
+}
+
+[data-skin='classic'] .itp-float-bar {
+  border-top: 0;
+  backdrop-filter: saturate(180%) blur(18px) !important;
+  -webkit-backdrop-filter: saturate(180%) blur(18px) !important;
+}
+
+[data-skin='classic'] .itp-float-bar .itp-float-bar-item:hover {
+  background: rgb(225 225 225 / 20%);
+  border-radius: 3px;
+}
+
+@media (max-width: 768px) {
+  [data-skin='classic'] .gpro-slogan {
+    font-size: 28px;
+  }
+
+  [data-skin='classic'] .gpro-container {
+    margin-top: 60px;
+  }
+
+  [data-skin='classic'] .gpro-tile-descr {
+    opacity: .6;
+  }
+
+}
+
+@media (max-width: 1022px) {
+  [data-skin='classic'] .itp-float-bar {
+    border-radius: 12px 12px 0 0;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-skin='classic'] body:has(.album-area),
+  :root[data-skin='classic'] body:has(.post-album) {
+    background-color: #121212;
+  }
+
+  [data-skin='classic'] .gpro-slogan {
+    color: var(--text-strong);
+  }
+
+  [data-skin='classic'] .post-album .album-item {
+    border-color: #fff;
+  }
+}
