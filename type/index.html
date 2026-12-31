@@ -4,7 +4,7 @@
 
 <!DOCTYPE html>
 
-<html lang="zh-CN" data-skin="modern">
+<html lang="zh-CN" data-skin="classic">
 <!-- Head tag -->
 <head>
   <meta charset="utf-8">
@@ -143,6 +143,8 @@
   
 
   
+    <link rel="stylesheet" href="/Gallery/custom/style.ebefa232a42af17abf4c4cf4423e6fc4.css">
+  
 
   <!-- jquery -->
   
@@ -241,21 +243,21 @@
   <!--只在 **非文章** 页面显示-->
   
   
-  <a class="itp-float-bar-item rounded itp-nav-item itp-nav-idx-0" href="https://kinglear1606.github.io/" title="归档">
-    
-    <iconpark-icon class="navicon" name="inbox"></iconpark-icon>
-    
-  </a>
-  
-  <a class="itp-float-bar-item rounded itp-nav-item itp-nav-idx-1" href="/Gallery/location" title="地图">
+  <a class="itp-float-bar-item rounded itp-nav-item itp-nav-idx-0" href="/Gallery/location" title="地图">
     
     <iconpark-icon class="navicon" name="local-two"></iconpark-icon>
     
   </a>
   
-  <a class="itp-float-bar-item rounded itp-nav-item itp-nav-idx-2" href="/Gallery/random" title="随机">
+  <a class="itp-float-bar-item rounded itp-nav-item itp-nav-idx-1" href="https://kinglear1606.github.io/" title="归档">
     
-    <iconpark-icon class="navicon" name="pic"></iconpark-icon>
+    <iconpark-icon class="navicon" name="inbox"></iconpark-icon>
+    
+  </a>
+  
+  <a class="itp-float-bar-item rounded itp-nav-item itp-nav-idx-2" href="/Gallery/grid-all" title="时间线">
+    
+    <iconpark-icon class="navicon" name="grid-nine"></iconpark-icon>
     
   </a>
   
@@ -265,9 +267,9 @@
     
   </a>
   
-  <a class="itp-float-bar-item rounded itp-nav-item itp-nav-idx-4" href="/Gallery/grid-all" title="时间线">
+  <a class="itp-float-bar-item rounded itp-nav-item itp-nav-idx-4" href="/Gallery/random" title="随机">
     
-    <iconpark-icon class="navicon" name="grid-nine"></iconpark-icon>
+    <iconpark-icon class="navicon" name="pic"></iconpark-icon>
     
   </a>
   
@@ -302,9 +304,9 @@
       <span>状态监控</span>
     </a>
     
-    <a class="itp-nav-sheet-item" href="/Gallery/grid-all">
-      <iconpark-icon class="navicon" name="grid-nine"></iconpark-icon>
-      <span>时间线</span>
+    <a class="itp-nav-sheet-item" href="/Gallery/random">
+      <iconpark-icon class="navicon" name="pic"></iconpark-icon>
+      <span>随机</span>
     </a>
     
   </div>
@@ -560,7 +562,7 @@
   var root = document.documentElement;
   var KEY = 'sdt.overrides.v1';
 
-  window.__sdtDefaultSkin = 'modern';
+  window.__sdtDefaultSkin = 'classic';
   window.__sdtShowButton = false;
 
   // ── 1) 重放覆盖 ────────────────────────────────────────────────────────
